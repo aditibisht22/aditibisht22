@@ -1,6 +1,4 @@
 ## Hi there 👋
-# 💫 About Me:
-Full-Stack Web Developer<br><br>I am a passionate Full-Stack Web Developer with a strong enthusiasm for exploring and adopting new technologies. I enjoy building dynamic, user-friendly applications that combine clean front-end design with efficient back-end architecture. With experience in modern frameworks, databases, and development tools, I constantly strive to improve my skills and stay updated with the fast-evolving tech landscape.<br><br>I love turning ideas into functional digital solutions—whether it’s crafting responsive interfaces, designing scalable APIs, or optimizing performance. Curiosity drives me, and I am always eager to experiment with emerging tools, frameworks, and industry best practices. My goal is to create impactful applications while continuously growing as a developer.<br><br>If I'm not coding, you'll probably see me reading a book, listening to music or learning a new skill.
 
 
 ## 🌐 Socials:
